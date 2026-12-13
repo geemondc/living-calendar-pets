@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pets Living Calendar — 12 Months of Cute</title>
-<meta name="description" content="A free living calendar: a dog or cat for every month, in a beautiful place, changing from day to sunset to night. Want your pet to be a month?">
+<meta name="description" content="A free living calendar: a different animal for every month, in a beautiful place, changing from day to sunset to night. Want your pet to be a month?">
 <style>
 :root{--gold:#d9a441;--cream:#fdf6e9;--ink:#241610;--bg:#17100d;--card:#241a14}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -65,11 +65,11 @@ footer a{color:#ffe9bd}
 <main>
 <div class="stage-wrap">
 <div class="stage" id="stage" role="button" aria-label="Tap to view this month full screen" tabindex="0">
-<img id="hero" src="01-jan-ski-dog.jpg" alt="January: a happy dog in a ski scarf in snowy Aspen">
+<img id="hero" src="01-jan-ski-dog.jpg" alt="January: a penguin skiing in Aspen">
 <div class="grade" id="grade"></div><div class="tint" id="tint"></div>
 <canvas id="particles" aria-hidden="true"></canvas>
 <div class="phase" id="phase">☀️ Day</div>
-<div class="caption"><div class="month" id="capMonth">January</div><div class="sub" id="capSub">Ski Dog · Aspen</div></div>
+<div class="caption"><div class="month" id="capMonth">January</div><div class="sub" id="capSub">Ski Penguin · Aspen</div></div>
 </div>
 </div>
 <div class="navrow">
@@ -86,7 +86,7 @@ footer a{color:#ffe9bd}
 </section>
 <section class="panel">
 <h2>Want your pet to be a month? 🐾</h2>
-<p>Pick your month and your place. Send us a photo of your dog or cat — we put them somewhere beautiful, make the picture live from day to night, and put their name on their month. You approve it before anything posts.</p>
+<p>Pick your month and your place. Send us a photo of your pet — we put them somewhere beautiful, make the picture live from day to night, and put their name on their month. You approve it before anything posts.</p>
 <a class="cta" href="https://thelivingphotos.com/">Make my pet a month</a>
 <p class="small">Free to enjoy · Send a month as a Living Card · Keep it as your background</p>
 </section>
@@ -95,18 +95,18 @@ footer a{color:#ffe9bd}
 <footer>December brings winter lights for <b>Christmas and Hanukkah</b> both. · <a href="https://thelivingphotos.com/">thelivingphotos.com</a></footer>
 <script>
 const MONTHS=[
-{name:"January",sub:"Ski Dog · Aspen",img:"01-jan-ski-dog.jpg",alt:"January: a happy dog in a ski scarf in snowy Aspen",fx:"snow"},
-{name:"February",sub:"Valentine Cat · Paris",img:"02-feb-valentine-cat.jpg",alt:"February: an elegant cat among roses in Paris",fx:"petals"},
-{name:"March",sub:"Tennis Dog · Palm Beach",img:"03-mar-tennis-dog.jpg",alt:"March: a corgi with a tennis ball in Palm Beach",fx:"sparkle"},
-{name:"April",sub:"Cherry Blossom Cat · Kyoto",img:"04-apr-kyoto-cat.jpg",alt:"April: a cat under cherry blossoms in Kyoto",fx:"petals"},
-{name:"May",sub:"Soccer Dog · Rio",img:"05-may-soccer-dog.jpg",alt:"May: a border collie with a soccer ball in Rio",fx:"confetti"},
-{name:"June",sub:"Surf Dog · Hawaii",img:"06-jun-surf-dog.jpg",alt:"June: a dog surfing a gentle wave in Hawaii",fx:"sparkle"},
-{name:"July",sub:"Beach Volleyball Dog · Malibu",img:"07-jul-volleyball-dog.jpg",alt:"July: a puppy leaping at a beach volleyball in Malibu",fx:"sparkle"},
-{name:"August",sub:"Pool Dog · Santorini",img:"08-aug-pool-dog.jpg",alt:"August: a dachshund on a pool float in Santorini",fx:"bubbles"},
-{name:"September",sub:"Cheer Dog · College Stadium",img:"09-sep-cheer-dog.jpg",alt:"September: a corgi with pom-poms in a college stadium",fx:"confetti"},
-{name:"October",sub:"Halloween Cat · Venice",img:"10-oct-halloween-cat.jpg",alt:"October: a black cat in a masquerade mask in Venice",fx:"sparkle"},
-{name:"November",sub:"Thanksgiving Dog · Vineyard",img:"11-nov-thanksgiving-dog.jpg",alt:"November: a golden retriever in an autumn vineyard",fx:"leaves"},
-{name:"December",sub:"Winter Lights · Christmas & Hanukkah",img:"12-dec-winter-lights.jpg",alt:"December: a cat and puppy in snow by winter lights, a tree and a menorah",fx:"snow"}
+{name:"January",sub:"Ski Penguin · Aspen",img:"01-jan-ski-dog.jpg",alt:"January: a penguin skiing in Aspen",fx:"snow"},
+{name:"February",sub:"Valentine Panda · Paris",img:"02-feb-valentine-cat.jpg",alt:"February: a panda with roses in Paris",fx:"petals"},
+{name:"March",sub:"Tennis Bunny · Palm Beach",img:"03-mar-tennis-dog.jpg",alt:"March: a bunny playing tennis in Palm Beach",fx:"sparkle"},
+{name:"April",sub:"Cherry Blossom Fox · Kyoto",img:"04-apr-kyoto-cat.jpg",alt:"April: a fox under cherry blossoms in Kyoto",fx:"petals"},
+{name:"May",sub:"Soccer Monkey · Rio",img:"05-may-soccer-dog.jpg",alt:"May: a monkey with a soccer ball in Rio",fx:"confetti"},
+{name:"June",sub:"Surf Turtle · Hawaii",img:"06-jun-surf-dog.jpg",alt:"June: a sea turtle surfing in Hawaii",fx:"sparkle"},
+{name:"July",sub:"Beach Volleyball Flamingo · Malibu",img:"07-jul-volleyball-dog.jpg",alt:"July: a flamingo playing beach volleyball in Malibu",fx:"sparkle"},
+{name:"August",sub:"Pool Otter · Santorini",img:"08-aug-pool-dog.jpg",alt:"August: an otter in a pool in Santorini",fx:"bubbles"},
+{name:"September",sub:"Cheer Raccoon · Stadium",img:"09-sep-cheer-dog.jpg",alt:"September: a raccoon cheerleader in a stadium",fx:"confetti"},
+{name:"October",sub:"Halloween Owl · Venice",img:"10-oct-halloween-cat.jpg",alt:"October: an owl in a masquerade mask in Venice",fx:"sparkle"},
+{name:"November",sub:"Thanksgiving Deer · Vineyard",img:"11-nov-thanksgiving-dog.jpg",alt:"November: a deer in an autumn vineyard",fx:"leaves"},
+{name:"December",sub:"Winter Lights · Christmas & Hanukkah",img:"12-dec-winter-lights.jpg",alt:"December: a reindeer in snow by winter lights, a tree and a menorah",fx:"snow"}
 ];
 let idx=new Date().getMonth(); if(idx<0||idx>11)idx=0;
 const hero=document.getElementById('hero'),capMonth=document.getElementById('capMonth'),capSub=document.getElementById('capSub');
